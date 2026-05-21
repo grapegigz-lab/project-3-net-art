@@ -19,7 +19,7 @@ function setup() {
 }
 
 function draw() {
-  background(10, 75, 29);
+  background(0);
 
   noStroke();
   for (let i = 0; i < obstacles.length; i++) {
